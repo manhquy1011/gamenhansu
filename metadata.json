@@ -1,0 +1,6 @@
+{
+  "name": "Điều phối Nhân sự — 6 Cơ quan",
+  "description": "Bảng điều phối nhân sự trực quan dạng quân cờ kéo thả giữa 6 cơ quan với giới hạn cấp bậc, thống kê tức thời và lưu trữ phương án.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

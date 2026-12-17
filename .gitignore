@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.vite/
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.local
+.env*
+!.env.example
